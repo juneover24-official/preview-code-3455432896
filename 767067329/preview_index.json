@@ -1,7 +1,7 @@
 {
   "qq_number": "3455432896",
   "group_number": "767067329",
-  "updated_at": "2026-12-26T15:35:36+00:00",
+  "updated_at": "2026-12-26T16:29:29+00:00",
   "skins": [
     {
       "name": "小欣-咪咪诊所",
@@ -9,6 +9,13 @@
       "thumb": "小欣-咪咪诊所.bdi_py_26_light_thumb.png",
       "full": "小欣-咪咪诊所.bdi_py_26_light_thumb.png",
       "file_id": "a67ee8d553e3e4e7d1057e049a696544"
+    },
+    {
+      "name": "小欣-咪咪诊所",
+      "file": "小欣-咪咪诊所.bds",
+      "thumb": "小欣-咪咪诊所.bds_py_26_light_thumb.png",
+      "full": "小欣-咪咪诊所.bds_py_26_light_thumb.png",
+      "file_id": "408eed263aed6097e1fd1478800bc798"
     }
   ]
 }
